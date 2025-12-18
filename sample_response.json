@@ -1,0 +1,9 @@
+{
+  "status": "Success",
+  "birds_detected_total": 15,
+  "video_saved_at": "outputs/detection_results",
+  "implementation_notes": {
+    "method": "YOLOv8 + BoT-SORT Tracking",
+    "weight_proxy": "Bounding Box Area (Width x Height)"
+  }
+}
